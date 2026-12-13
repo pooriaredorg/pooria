@@ -18,7 +18,7 @@
     },
     {
       "type": "masque",
-      "tag": "AUTO | Official IPv4 | 162.159.198.66 | 443 | MASQUE Nav",
+      "tag": "testOOORIA | Official IPv4 | 162.159.198.66 | 443 | MASQUE Nav",
       "vhttp": "auto",
       "server_name": "chess.com",
       "use_ipv6": false,
